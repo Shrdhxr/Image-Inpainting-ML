@@ -77,11 +77,11 @@ x2, y2 = read_data('data2.png')
 
 ### Linearly Separable Dataset:
 
-<img width="64" height="64" alt="data2" src="https://github.com/user-attachments/assets/3b434cd5-87af-46f9-8ed0-0c151ca35728" />
+<img width="64" height="64" alt="data1" src="https://github.com/user-attachments/assets/8f858f8b-9d80-4d07-8f60-74cd33a8f37c" />
 
 ### Non-linearly Separable Dataset:
 
-<img width="64" height="64" alt="data1" src="https://github.com/user-attachments/assets/8f858f8b-9d80-4d07-8f60-74cd33a8f37c" />
+<img width="64" height="64" alt="data2" src="https://github.com/user-attachments/assets/3b434cd5-87af-46f9-8ed0-0c151ca35728" />
 
 ---
 
